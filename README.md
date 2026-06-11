@@ -1,4 +1,4 @@
-# Numerical-Analysis
+# Numerical Analysis
 
 1. Bisection Method
 2. Method of False Position.
